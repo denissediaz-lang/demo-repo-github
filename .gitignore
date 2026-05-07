@@ -1,0 +1,6 @@
+.env
+
+models/
+data/
+
+#Aunque haga el git add no se va a pasar
